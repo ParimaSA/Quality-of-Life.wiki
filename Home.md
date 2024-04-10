@@ -4,10 +4,11 @@
 
 **Week2** (14-20 April)
 * coding the data part 
+* coding the UI part: Flight Data frame
 
 
 **Week3** (21-27 April)
-* coding the UI part
+* coding the UI part: Create Graph frame
 
 **Week4** (28 April - 4 May)
 *  recheck the project

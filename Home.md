@@ -1,15 +1,8 @@
-# Plan for project
-**Week1** (9-13 April)
-* revise the proposal
+# Quality of Life by country
 
-**Week2** (14-20 April)
-* coding the data part 
-* coding the UI part: Flight Data frame
+***
 
-
-**Week3** (21-27 April)
-* coding the UI part: Create Graph frame
-
-**Week4** (28 April - 4 May)
-*  recheck the project
-*  write the diagram
+* [Project Proposal](https://docs.google.com/document/d/1wn12IJUeAvIHc4JqrAbHlYGXNEEokNY0FmROQMaQSRM/edit?usp=sharing)
+* Development Plan
+* Design Documents and UML Diagrams
+* How to Install
